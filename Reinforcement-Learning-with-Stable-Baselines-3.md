@@ -48,7 +48,7 @@ pip install tensorboard wandb
 flowchart TD
     A[Agent] --|Action| B[Environment (Gym)]
     B --|Observation, Reward| A
-    A -- Policy Update (SB3 Algorithm) --> A
+    A --|Policy Update (SB3 Algorithm)| A
 ```
 
 ---
