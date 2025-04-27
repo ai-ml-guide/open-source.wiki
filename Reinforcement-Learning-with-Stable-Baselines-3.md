@@ -44,11 +44,20 @@ pip install tensorboard wandb
 
 ## Architecture & Flow Diagram
 
-```mermaid
-flowchart TD
-    A[Agent] --|Action| B[Environment (Gym)]
-    B --|Observation, Reward| A
-    A --|Policy Update (SB3 Algorithm)| A
+```
+Agent
+  │
+  ▼
+Environment (Gym)
+  │
+  ▼
+Agent (Observation + Reward)
+  │
+  ▼
+SB3 Algorithm (Policy Update)
+  │
+  ▼
+Agent (New Policy)
 ```
 
 ---
