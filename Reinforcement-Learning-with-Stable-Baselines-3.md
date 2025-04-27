@@ -46,10 +46,9 @@ pip install tensorboard wandb
 
 ```mermaid
 flowchart TD
-    A[Agent] --> B[Environment (Gym)]
-    B --> A
-    A --> C[SB3 Algorithm]
-    C --> A
+    A[Agent] --|Action| B[Environment (Gym)]
+    B --|Observation, Reward| A
+    A -- Policy Update (SB3 Algorithm) --> A
 ```
 
 ---
